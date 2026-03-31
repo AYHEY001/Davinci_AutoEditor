@@ -20,7 +20,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/aieditor/daVinci-AutoEditor.git
+git clone https://github.com/AYHEY001/DaVinci-AutoEditor.git
 cd daVinci_AutoEditor
 ```
 
